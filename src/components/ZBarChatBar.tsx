@@ -54,6 +54,7 @@ export default function ZBarChatBar({ onSend, onAttach, onOpenSidebar }: Props) 
           className="p-2 rounded-full hover:bg-white/10 cursor-pointer "
         >
           <Menu className="w-5 h-5" />
+          
         </button>
 
         {/* Attach */}

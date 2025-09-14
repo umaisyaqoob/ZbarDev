@@ -43,24 +43,25 @@ export default function ZBarChatBar({ onSend, onAttach, onOpenSidebar }: Props) 
   return (
     // safe-area bottom for iOS
     <div
-      className="fixed inset-x-0 bottom-[60px] z-50 p-4 pointer-events-none"
+      className="fixed inset-x-0 bottom-0 z-50 p-4 pointer-events-none bg-white z-[100]"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
-      <div className="mx-auto max-w-3xl pointer-events-auto bg-black text-white rounded-3xl px-3 py-2 flex items-center gap-3 shadow-xl">
+      <div className="mx-auto max-w-3xl pointer-events-auto bg-black text-white rounded-3xl px-3 py-2 flex items-center gap-3 shadow-xl mb-[60px]">
         {/* Sidebar / menu */}
         <button
           aria-label="Open menu"
           onClick={() => onOpenSidebar?.()}
-          className="p-2 rounded-full hover:bg-white/10"
+          className="p-2 rounded-full hover:bg-white/10 cursor-pointer "
         >
           <Menu className="w-5 h-5" />
+          {/* Hello Test QA*/}
         </button>
 
         {/* Attach */}
         <button
           aria-label="Attach file"
           onClick={handleAttachClick}
-          className="p-2 rounded-full hover:bg-white/10"
+          className="p-2 rounded-full hover:bg-white/10 cursor-pointer"
         >
           <Paperclip className="w-5 h-5" />
         </button>
@@ -89,7 +90,7 @@ export default function ZBarChatBar({ onSend, onAttach, onOpenSidebar }: Props) 
           onClick={handleSend}
           disabled={!text.trim()}
           className={`p-3 rounded-full ml-1 transition ${
-            text.trim() ? 'bg-white text-black' : 'bg-white/20 text-white/60 cursor-not-allowed'
+            text.trim() ? 'bg-white text-black cursor-pointer' : 'bg-white/20 text-white/60 cursor-not-allowed'
           }`}
           aria-label="Send"
         >

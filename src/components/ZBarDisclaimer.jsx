@@ -27,6 +27,7 @@ const styles = {
     bottom: "20px",
     left: "50%",
     transform: "translateX(-50%)",
+    zIndex: 1000,
   },
   text: {
     margin: 0
